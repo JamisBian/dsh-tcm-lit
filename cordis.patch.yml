@@ -1,0 +1,5 @@
+# dsh-tcm-lit bundle patch: one insert row registering the host-half plugin.
+# The row name must match the npm package name and the host half's exported `name`.
+- insert:
+    - id: tcm-lit
+      name: 'dsh-tcm-lit'
